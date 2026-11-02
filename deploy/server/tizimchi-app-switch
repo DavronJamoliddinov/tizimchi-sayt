@@ -5,16 +5,30 @@
 set -u
 F=/etc/caddy/sites/tizimchi.com.caddy
 NEW=https://app.tizimchi.com
-ME=$(hostname -I | awk '{print $1}')
-resolves() { [ "$(getent ahostsv4 "$1" | awk 'NR==1{print $1}')" = "$ME" ]; }
+# Domen shu serverga qaraydimi: uning IP'si serverning manzillaridan BIRI bo'lsin (`hostname -I` ning birinchisi emas —
+# u Docker tarmog'ining 10.88.x.1 ko'prigi bo'lib qolishi mumkin; 2026-11-02 da shu sabab /ilova o'tmay qolgan)
+resolves() {
+  ip=$(getent ahostsv4 "$1" | awk 'NR==1{print $1}')
+  [ -n "$ip" ] && hostname -I | tr ' ' '\n' | grep -qxF "$ip"
+}
 https_ok() { curl -fsS -o /dev/null --max-time 10 "https://$1/"; }
 reload() { /usr/local/sbin/caddy-sites-reload >/dev/null 2>&1; }
+# Sertifikatni qayta so'rash: sozlama o'zgarmagan bo'lsa oddiy reload hech narsa qilmaydi («config is unchanged») va Caddy
+# DNS paydo bo'lishidan oldingi xatodan keyin soatlab kutib turadi — majburiy (--force) qayta yuklash (uzilishsiz)
+kick_certs() {
+  ct=$(docker ps --filter publish=443 --format '{{.Names}} {{.Image}}' 2>/dev/null | awk '$2 ~ /(^|\/)caddy(:|$)/ {print $1; exit}')
+  if [ -n "$ct" ] && docker exec "$ct" test -f /tmp/Caddyfile.merged 2>/dev/null; then
+    docker exec "$ct" caddy reload --config /tmp/Caddyfile.merged --adapter caddyfile --force >/dev/null 2>&1 || reload
+  else
+    reload
+  fi
+}
 
 kick=0
 for d in app.tizimchi.com platforma.tizimchi.com; do
   if resolves "$d" && ! https_ok "$d"; then kick=1; fi
 done
-[ "$kick" -eq 1 ] && reload
+[ "$kick" -eq 1 ] && kick_certs
 
 if [ -f "$F" ] && ! grep -q "redir $NEW{uri} 302" "$F" && resolves app.tizimchi.com \
    && curl -fsS --max-time 10 "$NEW/config.js" 2>/dev/null | grep -q APP_VERSION; then
