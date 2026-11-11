@@ -25,7 +25,7 @@ export const CAPABILITY_GROUPS = [
         problem: "Qaytarilgan tovar qoldiqqa qo'shilmay qoladi, pul hisobi buziladi.",
         who: "Kassir va ega", access: "«Savdo» → sotuvlar tarixi" },
       { id: "chek", icon: "printer", title: "Chek",
-        text: "58 yoki 80 mm printerga chop etish, Telegramga yuborish yoki rasm qilib ulashish. Windows dasturida dialog oynasisiz bir bosishda chop etiladi. Chek pastidagi matnni o'zingiz yozasiz.",
+        text: "58 mm, 80 mm yoki A4 printerga chop etish, Telegramga yuborish yoki rasm qilib ulashish. Har qog'oz o'lchami uchun bir nechta chek ko'rinishi bor (ixcham, jadval, ustunli; A4 da nakladnoy), eng mosi oldindan tanlangan; shrift va chop etish kengligi sozlanadi. Sotuvdan so'ng chek o'zi chiqishi mumkin; Windows dasturida dialog oynasisiz chop etiladi. Chek pastidagi matnni o'zingiz yozasiz.",
         problem: "Xaridorga chek berish va uni saqlash noqulay.",
         who: "Kassir va xaridor", access: "Sotuvdan keyin; sozlamalar: Sozlamalar → «Chek va printer»" },
       { id: "smena", icon: "wallet", title: "Kassa smenasi va Z-hisobot",

@@ -159,7 +159,7 @@ export const INDUSTRY_PAGES = [
     features: [
       { title: "Savdo", items: [
         "Klaviaturadan tez kiritish: qidirish → Enter → soni → Enter",
-        "Chek: 58 yoki 80 mm printer, Telegram yoki rasm",
+        "Chek: 58 mm, 80 mm yoki A4 printer (bir nechta ko'rinish), Telegram yoki rasm",
         "Sotuvni qisman yoki to'liq qaytarish",
         "Buyurtma (zakaz): omborda yo'q tovar ham yoziladi",
       ] },
@@ -192,7 +192,7 @@ export const INDUSTRY_PAGES = [
     },
     faq: [
       { q: "Shtrix-kod skaneri shartmi?", a: "Shart emas. Telefon kamerasi bilan skanerlash mumkin. USB yoki Bluetooth skanerlar ham ishlaydi." },
-      { q: "Chek printeri kerakmi?", a: "Ixtiyoriy. 58 yoki 80 mm chek printeriga chop etish mumkin. Chekni Telegram orqali yuborish yoki rasm sifatida ulashish ham mumkin." },
+      { q: "Chek printeri kerakmi?", a: "Ixtiyoriy. 58 yoki 80 mm chek printeriga yoki oddiy A4 printerga chop etish mumkin; chek ko'rinishi qog'oz o'lchamiga moslab tanlanadi. Chekni Telegram orqali yuborish yoki rasm sifatida ulashish ham mumkin." },
       { q: "Bir nechta sotuvchi ishlay oladimi?", a: "Ha. Egasi sotuvchilarga alohida login ochadi (soni tarifga bog'liq). Barcha qurilmalardagi sotuvlar real vaqtda ko'rinadi." },
       { q: "Internet uzilsa ma'lumot yo'qolmaydimi?", a: "Yo'qolmaydi. Internetsiz qilingan sotuv, qarz va kirim navbatda turadi va internet qaytganda tartib bilan yuboriladi — ikki marta yozilmaydi." },
     ],
