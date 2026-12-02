@@ -26,7 +26,6 @@ export function renderAdmin(c, b) {
 <meta name="theme-color" content="#FCFCFB">
 <meta name="color-scheme" content="light">
 <meta name="format-detection" content="telephone=no">
-<link rel="icon" href="${c.asset("img/favicon.svg")}" type="image/svg+xml">
 <link rel="icon" href="${c.asset("img/favicon-32.png")}" type="image/png" sizes="32x32">
 <link rel="preload" href="${c.asset("fonts/inter-latin.woff2")}" as="font" type="font/woff2" crossorigin>
 ${b.css.map((h) => `<link rel="stylesheet" href="${h}">`).join("\n")}
@@ -38,7 +37,7 @@ ${b.modules.map((m) => `<link rel="modulepreload" href="${m}">`).join("\n")}
 ${c.cfg.dev ? `<div class="devbar" role="note">${c.icon("info")}<span><b>Lokal ko‘rinish.</b> Sayt boshqaruvi ${c.cfg.supabaseUrl ? "haqiqiy backend’ga ulangan — o‘zgarishlar saytda ko‘rinadi." : "backend’siz ochilgan."}</span></div>` : ""}
 <header class="adm-hdr">
   <div class="wrap adm-hdr-in">
-    <a class="brand" href="/" aria-label="Tizimchi — saytning bosh sahifasi"><img src="${c.asset("img/logo.svg")}" alt="" width="30" height="30"><span>Tizimchi</span></a>
+    <a class="brand" href="/" aria-label="Tizimchi — saytning bosh sahifasi"><img src="${c.asset("img/logo-128.png")}" alt="" width="30" height="30"><span>Tizimchi</span></a>
     <span class="adm-tag">Admin</span>
     <div class="adm-hdr-end">
       <a class="btn btn-ghost btn-sm adm-site-link" href="/" target="_blank" rel="noopener">${c.icon("external-link")}<span>Saytni ochish</span><span class="sr-only"> (yangi oynada ochiladi)</span></a>

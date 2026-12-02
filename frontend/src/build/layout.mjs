@@ -53,7 +53,6 @@ ${ogUrl ? `<meta property="og:image" content="${esc(ogUrl)}">
 <meta name="twitter:image" content="${esc(ogUrl)}">` : '<meta name="twitter:card" content="summary">'}
 <meta name="twitter:title" content="${at(p.fullTitle || p.title)}">
 <meta name="twitter:description" content="${at(p.description)}">
-<link rel="icon" href="${c.asset("img/favicon.svg")}" type="image/svg+xml">
 <link rel="icon" href="${c.asset("img/favicon-32.png")}" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="${c.asset("img/apple-touch-icon.png")}">
 <link rel="preload" href="${c.asset("fonts/inter-latin.woff2")}" as="font" type="font/woff2" crossorigin>
@@ -83,7 +82,7 @@ function header(c, active) {
     `<a class="${cls}" href="${n.href}"${n.key === active ? ' aria-current="page"' : ""}>${tx(n.label)}</a>`;
   return `<header class="hdr" data-header>
   <div class="hdr-in">
-    <a class="brand" href="/" aria-label="Tizimchi — bosh sahifa"><img src="${c.asset("img/logo.svg")}" alt="" width="30" height="30"><span>Tizimchi</span></a>
+    <a class="brand" href="/" aria-label="Tizimchi — bosh sahifa"><img src="${c.asset("img/logo-128.png")}" alt="" width="30" height="30"><span>Tizimchi</span></a>
     <nav class="nav" aria-label="Asosiy">${NAV.map((n) => link(n, "nav-link")).join("")}</nav>
     <div class="hdr-actions">
       <a class="hdr-login" href="${esc(c.appUrl())}">${c.icon("log-in")}<span>Tizimga kirish</span></a>
@@ -119,7 +118,7 @@ function footer(c) {
   return `<footer class="ftr">
   <div class="wrap ftr-grid">
     <div class="ftr-brand">
-      <a class="brand" href="/"><img src="${c.asset("img/logo.svg")}" alt="" width="30" height="30" loading="lazy"><span>Tizimchi</span></a>
+      <a class="brand" href="/"><img src="${c.asset("img/logo-128.png")}" alt="" width="30" height="30" loading="lazy"><span>Tizimchi</span></a>
       <p>${tx("Savdo, ombor, qarzlar, xodimlar va hisobotlarni bitta tizimda yuritish uchun platforma. Restoran, do'kon, dorixona va boshqa bizneslar uchun.")}</p>
       <ul class="ftr-contact">
         <li><a href="tel:${esc(c.cfg.phone.replace(/\s/g, ""))}">${c.icon("phone")}<span>${esc(c.cfg.phone)}</span></a></li>

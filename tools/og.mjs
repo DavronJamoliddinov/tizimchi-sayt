@@ -12,7 +12,7 @@ const { INDUSTRY_PAGES } = await import(pathToFileURL(path.join(SITE, "content",
 const { typo, esc } = await import(pathToFileURL(path.join(SITE, "src", "client", "util.js")).href);
 const icons = JSON.parse(fs.readFileSync(path.join(SITE, "assets", "icons.json"), "utf8")).icons;
 const fileUrl = (p) => pathToFileURL(p).href;
-const logo = fileUrl(path.join(SITE, "assets", "img", "logo.svg"));
+const logo = fileUrl(path.join(SITE, "assets", "img", "logo-512.png"));
 const font = fileUrl(path.join(SITE, "assets", "fonts", "inter-latin.woff2"));
 const fontExt = fileUrl(path.join(SITE, "assets", "fonts", "inter-latin-ext.woff2"));
 const shot = (n) => fileUrl(path.join(SITE, "assets", "shots", `${n}@1.5x.webp`));

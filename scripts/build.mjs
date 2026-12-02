@@ -125,8 +125,7 @@ for (const f of Object.values(fonts.faces)) A.add(`fonts/${f.file}`, readFileSyn
 A.add("fonts/OFL.txt", readFileSync(join(ASSETS, "fonts", "OFL.txt")));
 A.addDir(join(ASSETS, "shots"), "shots", (f) => f.endsWith(".webp"));
 for (const [name, s] of Object.entries(SHOTS)) for (const d of s.dprs) A.url(`shots/${name}@${d}x.webp`); // har bir kadr bor-yo'qligi
-A.add("img/logo.svg", readFileSync(join(ASSETS, "img", "logo.svg")));
-A.add("img/favicon.svg", readFileSync(join(ASSETS, "img", "logo.svg")));
+A.add("img/logo-128.png", readFileSync(join(ASSETS, "img", "logo-128.png")));
 A.add("img/favicon-32.png", readFileSync(join(ASSETS, "img", "favicon-32.png")));
 A.add("img/apple-touch-icon.png", readFileSync(join(ASSETS, "img", "apple-touch-icon.png")));
 A.add("img/logo-512.png", readFileSync(join(ASSETS, "img", "logo-512.png")));

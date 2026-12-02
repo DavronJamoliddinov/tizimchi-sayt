@@ -28,7 +28,7 @@ export class Assets {
     this.files = [];
   }
 
-  /** Faylni qo'shish: logical — "img/logo.svg" kabi; content — Buffer yoki matn */
+  /** Faylni qo'shish: logical — "img/logo-128.png" kabi; content — Buffer yoki matn */
   add(/** @type {string} */ logical, /** @type {Buffer | string} */ content) {
     const ext = extname(logical);
     const hashed = `${logical.slice(0, -ext.length)}.${hash8(content)}${ext}`;

@@ -229,7 +229,7 @@ const SHOTS = {
     vp: DESK, url: "?tab=sozlamalar", setup: enrich, wait: 900,
     prep: async (page) => {
       await page.evaluate(() => { S.ui.set.page = "xodimlar"; renderView(); });
-      const b = await page.waitForSelector('[data-act="staff-perms"]', { timeout: 8000 });
+      const b = await page.waitForSelector('[data-act="rs-staff-edit"]', { timeout: 8000 });
       await b.evaluate((e) => e.scrollIntoView({ block: "center" }));
       await sleep(300);
       await b.click();
