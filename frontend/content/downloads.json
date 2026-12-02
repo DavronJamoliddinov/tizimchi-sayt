@@ -1,18 +1,18 @@
 {
   "windows": {
-    "file": "Tizimchi-Setup-2.12.0.exe",
-    "version": "2.12.0",
-    "bytes": 112686089,
-    "sha256": "29380853669223460731fe7d8f1f2733b69304be2cfedb675dc08f91b89dee00",
-    "date": "2026-11-02",
+    "file": "Tizimchi-Setup-2.16.0.exe",
+    "version": "2.16.0",
+    "bytes": 113269303,
+    "sha256": "7a0ff024eaa388f417c16279450aa9ad167c9314d06e43025c5d4c348d6a0a0a",
+    "date": "2026-12-02",
     "signed": false
   },
   "android": {
-    "file": "Tizimchi-2.12.0.apk",
-    "version": "2.12.0",
-    "bytes": 2147368,
-    "sha256": "d9365498fe8727691e620c0733139030c242ab3be77b76d468eb54a25b5735a4",
-    "date": "2026-11-02",
+    "file": "Tizimchi-2.16.0.apk",
+    "version": "2.16.0",
+    "bytes": 3482664,
+    "sha256": "4a0990182c33f12be209f7ec64266670e34207ac39594c2df209bc557007c5b6",
+    "date": "2026-12-02",
     "cert_sha256": "EA:48:23:A5:13:D6:A2:3A:5B:3E:7B:03:68:DC:B7:B1:71:9A:D8:BB:77:8C:09:3B:3D:BC:C7:E6:7B:E1:90:8A",
     "min_android": "8.0"
   }
