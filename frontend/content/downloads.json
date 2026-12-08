@@ -8,10 +8,10 @@
     "signed": false
   },
   "android": {
-    "file": "Tizimchi-2.17.0.apk",
-    "version": "2.17.0",
+    "file": "Tizimchi-2.17.1.apk",
+    "version": "2.17.1",
     "bytes": 3482664,
-    "sha256": "40939346774a437c252db9227f75615fcc8974e6228da8a63b180ee498b5c26d",
+    "sha256": "61c031b90d9f69fef2712f280202bdbb3c46c332ce8fea4f632494c7cec53afa",
     "date": "2026-12-08",
     "cert_sha256": "EA:48:23:A5:13:D6:A2:3A:5B:3E:7B:03:68:DC:B7:B1:71:9A:D8:BB:77:8C:09:3B:3D:BC:C7:E6:7B:E1:90:8A",
     "min_android": "8.0"
