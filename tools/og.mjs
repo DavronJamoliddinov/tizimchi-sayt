@@ -1,5 +1,5 @@
 // Sayt uchun ijtimoiy tarmoq rasmlari (Open Graph, 1200×630): frontend/assets/og/<nom>.jpg
-// Har bir sahifa va biznes turi uchun — sarlavha va ilovaning haqiqiy ekrani bilan. Ishlatish: npm run og
+// Har bir sahifa va biznes turi uchun — sarlavha va ilovaning haqiqiy ekrani bilan. Ishlatish: npm run og [-- nom ...]   (argumentsiz — hammasi)
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
@@ -7,6 +7,7 @@ import { launch, ROOT } from "./lib.mjs";
 
 const SITE = path.join(ROOT, "frontend");
 const OUT = path.join(SITE, "assets", "og");
+const want = new Set(process.argv.slice(2));
 fs.mkdirSync(OUT, { recursive: true });
 const { INDUSTRY_PAGES } = await import(pathToFileURL(path.join(SITE, "content", "industries.mjs")).href);
 const { typo, esc } = await import(pathToFileURL(path.join(SITE, "src", "client", "util.js")).href);
@@ -70,6 +71,7 @@ try {
   await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
   const tmp = path.join(OUT, "_og.html");
   for (const [name, o] of JOBS) {
+    if (want.size && !want.has(name)) continue;
     fs.writeFileSync(tmp, html(o));
     await page.goto(fileUrl(tmp), { waitUntil: "networkidle0" });
     await page.evaluate(() => document.fonts.ready);

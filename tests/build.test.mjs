@@ -185,12 +185,12 @@ await test("asossiz da'volar yo'q: soxta statistika, kafolat, «eng yaxshi», mi
     assert.ok(!m, `${path}: «${m && m[0]}»`);
   }
 });
-await test("halollik: qisman mos sohalar sahifasida yo'q imkoniyatlar ochiq yozilgan", () => {
-  for (const ind of INDUSTRY_PAGES.filter((i) => i.fit === "partial")) {
+await test("halollik: yo'q imkoniyatlar sahifada ochiq yozilgan (qisman mos sohalarda — albatta)", () => {
+  for (const ind of INDUSTRY_PAGES.filter((i) => i.fit === "partial" || i.limits?.length)) {
     const html = byPath(`/biznes-turlari/${ind.slug}/index.html`).html;
     assert.ok(ind.limits?.length, `${ind.slug}: limits bo'sh`);
     assert.match(html, /Hozircha mavjud emas/, ind.slug);
-    assert.match(html, /Qisman mos/, ind.slug);
+    if (ind.fit === "partial") assert.match(html, /Qisman mos/, ind.slug);
   }
 });
 await test("huquqiy hujjatlar: saytning o'z matni, demo so'rovi bandlari va rekvizitlar", () => {

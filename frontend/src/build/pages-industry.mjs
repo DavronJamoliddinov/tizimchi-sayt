@@ -15,13 +15,13 @@ export function industriesIndex(c) {
   <div class="wrap">
     ${breadcrumbs(c, crumbs)}
     ${sectionHead({ h: 1, eyebrow: "Biznes turlari", title: "Har bir biznes uchun o'z yechimi",
-      lead: "Tizimchida restoran, dorixona, market, qurilish mollari va avto ehtiyot qismlar uchun tayyor rejimlar bor. Har bir sahifada nima tayyor va nima hozircha yo'qligi ochiq yozilgan." })}
+      lead: "Tizimchida restoran, dorixona, market, qurilish mollari, avto ehtiyot qismlar, mehmonxona va o'quv markazlari uchun tayyor rejimlar bor. Har bir sahifada nima tayyor va nima hozircha yo'qligi ochiq yozilgan." })}
   </div>
 </section>
 <section class="section section-tight">
   <div class="wrap">
     <div class="igrid">${main.map((i) => industryCard(c, i, { h: 2 })).join("")}${other ? industryCard(c, other, { h: 2, wide: true }) : ""}</div>
-    <dl class="fit-legend">${Object.entries(FIT).map(([k, v]) => `<div><dt><span class="badge badge-${k}">${tx(v.label)}</span></dt><dd>${tx(v.hint)}</dd></div>`).join("")}</dl>
+    <dl class="fit-legend">${Object.entries(FIT).filter(([k]) => INDUSTRY_PAGES.some((i) => i.fit === k)).map(([k, v]) => `<div><dt><span class="badge badge-${k}">${tx(v.label)}</span></dt><dd>${tx(v.hint)}</dd></div>`).join("")}</dl>
   </div>
 </section>
 ${ctaBand(c, { title: "Biznesingizga mosligini aniqlaymiz", text: "Demo so'rang — jarayoningizni birga ko'rib chiqamiz va qaysi imkoniyatlar kerakligini aytamiz.",

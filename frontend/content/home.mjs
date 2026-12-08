@@ -4,7 +4,7 @@
 export const HERO = {
   eyebrow: "Restoran, do'kon, dorixona va boshqa bizneslar uchun",
   title: ["Biznesingizni tartibga soling.", "Boshqaruvni soddalashtiring."],
-  lead: "Tizimchi — restoran, do'kon, supermarket, dorixona, mehmonxona va boshqa bizneslar uchun kundalik jarayonlarni boshqarishga yordam beradigan yagona platforma.",
+  lead: "Tizimchi — restoran, do'kon, supermarket, dorixona, mehmonxona, o'quv markazi va boshqa bizneslar uchun kundalik jarayonlarni boshqarishga yordam beradigan yagona platforma.",
   primary: { label: "Biznesim uchun ko'rish", href: "#biznes-turlari" },
   secondary: { label: "Platformani ko'rish", href: "#platforma" },
   trust: [

@@ -10,7 +10,7 @@ export function generalFaq(c) {
     { q: "Tizimchi nima?",
       a: "Tizimchi — savdo, ombor, qarzlar, xodimlar va hisobotlarni bitta tizimda yuritish uchun platforma. U brauzerda, telefonda (Android ilova yoki «Bosh ekranga qo'shish») va kompyuterda ishlaydi, internet uzilganda ham to'xtamaydi." },
     { q: "Tizimchi qaysi bizneslar uchun mos?",
-      a: "Ilovada tayyor rejimlar bor: oziq-ovqat va market, dorixona, restoran va kafe, qurilish mollari, avto ehtiyot qismlar va boshqa do'konlar. Ombor va ulgurji savdo umumiy imkoniyatlar bilan yuritiladi. Mehmonxona va o'quv markazlari uchun maxsus modul yo'q — ularning savdo, zaxira va moliya qismi uchun foydalanish mumkin.",
+      a: "Ilovada tayyor rejimlar bor: oziq-ovqat va market, dorixona, restoran va kafe, qurilish mollari, avto ehtiyot qismlar, mehmonxona va mehmon uylari, o'quv markazlari (bog'cha va maktablar ham) va boshqa do'konlar. Ombor va ulgurji savdo umumiy imkoniyatlar bilan yuritiladi.",
       link: { label: "Biznes turlari", href: "/biznes-turlari/" } },
     { q: "Platforma qanday ishlaydi?",
       a: "Ilovaga login va parol bilan kirasiz. Ma'lumotlar himoyalangan bulut serverida saqlanadi va barcha qurilmalaringizda real vaqtda yangilanadi. Internet bo'lmasa, amallar qurilmada navbatga qo'yiladi va internet qaytganda yuboriladi." },

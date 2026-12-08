@@ -89,7 +89,7 @@ function industries(c) {
       ${main.map((i) => industryCard(c, i)).join("")}
       ${other ? industryCard(c, other, { wide: true }) : ""}
     </div>
-    <dl class="fit-legend">${Object.entries(FIT).map(([k, v]) => `<div><dt><span class="badge badge-${k}">${tx(v.label)}</span></dt><dd>${tx(v.hint)}</dd></div>`).join("")}</dl>
+    <dl class="fit-legend">${Object.entries(FIT).filter(([k]) => INDUSTRY_PAGES.some((i) => i.fit === k)).map(([k, v]) => `<div><dt><span class="badge badge-${k}">${tx(v.label)}</span></dt><dd>${tx(v.hint)}</dd></div>`).join("")}</dl>
   </div>
 </section>`;
 }

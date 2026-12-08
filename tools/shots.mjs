@@ -273,6 +273,15 @@ const SHOTS = {
     vp: PHONE, url: "?dorixona=1&tab=savdo", setup: pharmacy, wait: 1000,
     prep: async (page) => { await page.focus("#cart-search"); await page.keyboard.type("panadol", { delay: 25 }); await sleep(900); },
   },
+  // Mehmonxona (?mehmonxona=1 — «Registon mehmonxonasi», 12 xona, har holatdagi bronlar)
+  "d-mehmonxona-jadval": { vp: DESK, url: "?mehmonxona=1&tab=h-board", wait: 1400 },
+  "p-mehmonxona-bugun": { vp: PHONE, url: "?mehmonxona=1&tab=h-today", wait: 1400 },
+  // O'quv markazi (?talim=1 — «Ziyo o'quv markazi», 16 o'quvchi, 4 guruh)
+  "d-talim-panel": {
+    vp: DESK, url: "?talim=1&tab=e-panel", wait: 1400,
+    prep: async (page) => { await page.click('[data-act="ep-period"][data-p="30"]'); await sleep(1200); },
+  },
+  "p-talim-tolovlar": { vp: PHONE, url: "?talim=1&tab=e-finance", wait: 1400 },
   // Qurilish mollari: kafel m² da (ikki birlik — quti), armatura tonnada; miqdorga qarab narx o'zi qo'llanadi
   "d-qurilish-ombor": { vp: DESK, url: "?tab=ombor", setup: QURILISH, wait: 900 },
   "p-qurilish-savdo": {

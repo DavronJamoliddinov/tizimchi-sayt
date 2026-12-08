@@ -27,6 +27,8 @@ export const SHOTS = {
   "d-qurilish-ombor": { ...D, alt: "Qurilish mollari ombori: kafel m² va qutida, armatura tonna va donada, miqdorga qarab narx pog'onalari va ulgurji narx" },
   "d-market-savdo": { ...D, alt: "Market kassasi: non, sut, tarozida tortilgan olma va blokda ham sotiladigan ichimlik, bugungi sotuvlar tarixi" },
   "d-xojalik-ombor": { ...D, alt: "Xo'jalik mollari ombori: shtrix-kodli tovarlar, kam qolgan va tugagan tovarlar filtri bilan" },
+  "d-mehmonxona-jadval": { ...D, alt: "Mehmonxona «Xonalar jadvali»: 14 kunlik bronlar va yashayotgan mehmonlar xonalar bo'yicha, to'lanmagan hisob va ta'mirga yopilgan xona belgisi bilan" },
+  "d-talim-panel": { ...D, alt: "O'quv markazi umumiy paneli: o'quvchilar, guruhlar, 30 kunlik davomat, muddati o'tgan qarz, kunlik tushum grafigi va to'lov turlari" },
   "p-savdo": { ...P, alt: "Telefondagi Tizimchi kassasi" },
   "p-hisobot": { ...P, alt: "Telefondagi «Hisobot» ekrani: tushum, foyda va kunlik grafik" },
   "p-mijozlar": { ...P, alt: "Telefondagi «Mijozlar» ekrani: qarzdorlar ro'yxati" },
@@ -36,6 +38,8 @@ export const SHOTS = {
   "p-qurilish-savdo": { ...P, alt: "Telefondagi kassa: kafelni m² yoki qutida sotish, miqdorga qarab narx va material kalkulyatori" },
   "p-market-savdo": { ...P, alt: "Telefondagi market kassasi: dona va kilogramm hisobidagi tovarlar" },
   "p-xojalik-savdo": { ...P, alt: "Telefondagi kassa: savatda lampochka va rozetka" },
+  "p-mehmonxona-bugun": { ...P, alt: "Telefondagi mehmonxona «Bugun» ekrani: band, bo'sh, tozalanmagan va yopiq xonalar, bugungi tushum, to'lanmagan summa va keladigan mehmonlar" },
+  "p-talim-tolovlar": { ...P, alt: "Telefondagi o'quv markazi «To'lovlar» ekrani: qarzdorlar, muddati o'tgan qarz va «To'lov» tugmasi" },
 };
 
 export const SHOT_NOTE = "Ilovaning haqiqiy ekrani · namunaviy ma'lumotlar";
