@@ -206,9 +206,35 @@ body.menu-open { overflow: hidden; }
   transform: translate(-50%, -50%); color: #fff; background: rgba(15, 17, 26, .42); -webkit-backdrop-filter: blur(12px) saturate(160%); backdrop-filter: blur(12px) saturate(160%);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .35), 0 8px 24px rgba(0, 0, 0, .25); transition: transform var(--t-2) var(--spring), background-color var(--t-2) var(--ease); }
 .tcard-play .ic, .player-play .ic { width: 22px; height: 22px; margin-left: 3px; fill: currentColor; }
-.tcard:hover .tcard-play { transform: translate(-50%, -50%) scale(1.08); background: rgba(var(--brand-rgb), .85); }
-.tcard-dur { position: absolute; right: 10px; bottom: 10px; padding: 2px 8px; border-radius: 6px; background: rgba(0, 0, 0, .68); color: #fff;
-  font-size: .75rem; font-weight: 600; letter-spacing: 0; font-variant-numeric: tabular-nums; }
+/* Muqovalarda sarlavha bor — markazdagi tugma uni yopmasin: faqat sichqoncha ustida chiqadi, doimiy belgi — davomiylik yorlig'ida */
+.tcard-play { opacity: 0; transform: translate(-50%, -50%) scale(.9); transition: opacity var(--t-2) var(--ease), transform var(--t-2) var(--spring), background-color var(--t-2) var(--ease); }
+@media (hover: hover) { .tcard:hover .tcard-play { opacity: 1; transform: translate(-50%, -50%); background: rgba(var(--brand-rgb), .85); } }
+.tcard-dur { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 7px;
+  background: rgba(0, 0, 0, .68); color: #fff; font-size: .75rem; font-weight: 600; letter-spacing: 0; font-variant-numeric: tabular-nums;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.tcard-dur .ic { width: 10px; height: 10px; fill: currentColor; }
+
+/* Kurs ro'yxati (biznes turi sahifasi): ikki ustun, tartib ustun bo'ylab — 1-dars chapda yuqorida */
+.tlist-sum { display: inline-flex; align-items: center; gap: 8px; margin-bottom: var(--s-5); color: var(--text-2); font-size: var(--fs-sm); font-weight: 600; }
+.tlist-sum .ic { width: 18px; height: 18px; color: var(--brand); }
+.tlist { list-style: none; margin: 0; padding: 0; column-gap: var(--s-5); }
+@media (min-width: 900px) { .tlist { columns: 2; } }
+.trow { position: relative; display: grid; grid-template-columns: 132px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 10px 14px 10px 10px;
+  margin-bottom: 10px; break-inside: avoid; border-radius: var(--r-md); background: var(--surface); border: 1px solid var(--line);
+  transition: box-shadow var(--t-3) var(--ease), border-color var(--t-2) var(--ease); }
+.trow:hover { box-shadow: var(--shadow-2); border-color: var(--line-2); }
+.trow > .ic { width: 18px; height: 18px; color: var(--text-3); transition: transform var(--t-2) var(--ease), color var(--t-2) var(--ease); }
+.trow:hover > .ic { transform: translateX(2px); color: var(--brand); }
+.trow-thumb { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #0E1220; }
+.trow-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.trow-thumb .tcard-dur { right: 5px; bottom: 5px; padding: 1px 5px; border-radius: 5px; font-size: .6875rem; }
+.trow-thumb .cover-art .ic { width: 20px; height: 20px; }
+.trow-body { display: grid; gap: 3px; min-width: 0; }
+.trow-title { font-weight: 600; font-size: .9375rem; line-height: 1.3; letter-spacing: -.012em; color: var(--text);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.trow:hover .trow-title { color: var(--brand); }
+.trow-meta { color: var(--text-3); font-size: var(--fs-xs); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 479px) { .trow { grid-template-columns: 112px minmax(0, 1fr); gap: 12px; } .trow > .ic { display: none; } }
 .tcard-body { display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-5); flex: 1; }
 .tcard-title { font-size: 1.0625rem; line-height: 1.3; letter-spacing: -.02em; }
 .tcard-desc { color: var(--text-2); font-size: .875rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }

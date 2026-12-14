@@ -1,1 +1,420 @@
-[]
+[
+  {
+    "id": "944e0cb0-f009-475f-93c7-d6f34e815259",
+    "slug": "tizimchi-bilan-tanishuv",
+    "title": "Tizimchi bilan tanishuv: ilova nimalardan iborat",
+    "description": "6 daqiqalik taqdimot: hisob daftarda nega pul yo'qoladi, Tizimchi qoldiq, qarz va foydani qanday o'zi hisoblaydi va qaysi bo'limlardan iborat. Kompyuter va telefonda, internetsiz ham ishlaydi — 1 oy bepul sinab ko'ring.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/tizimchi-bilan-tanishuv.mp4?v=d0ac7159ba",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/tizimchi-bilan-tanishuv.jpg?v=1ede04c1be",
+    "captions_url": null,
+    "industries": [
+      "umumiy"
+    ],
+    "product_section": "boshlash",
+    "capability": null,
+    "difficulty": "beginner",
+    "duration_sec": 385,
+    "tags": [],
+    "steps": [
+      "Muammo: hisob daftarda pul yo'qoladi",
+      "Yechim va natija",
+      "Kimlar uchun: sakkiz xil biznes",
+      "Savdo va aqlli qidiruv",
+      "Ombor va sun'iy intellekt",
+      "Qarz daftari",
+      "Ulgurji savdo zanjiri",
+      "Hisobot va xodimlar",
+      "Restoran, mehmonxona, o'quv markazi",
+      "Telefonda ham",
+      "Narxlar va boshlash"
+    ],
+    "transcript": "",
+    "sort_order": 10,
+    "is_featured": true,
+    "published_at": "2026-12-14T18:02:16Z",
+    "updated_at": "2026-12-14T18:02:16Z"
+  },
+  {
+    "id": "ef1f66b2-d4d5-4387-b4ca-2cecc9c8179c",
+    "slug": "avto-01-boshlash",
+    "title": "1-dars. Boshlash: ro'yxatdan o'tish va sozlash",
+    "description": "Ro'yxatdan o'tamiz, raqamni Telegram orqali tasdiqlaymiz va do'konni ishga tayyorlaymiz: biznes turi, dollar kursi va joylar.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-01-boshlash.mp4?v=040e943fa3",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-01-boshlash.jpg?v=1add2aa559",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-01-boshlash.vtt?v=9b0d46f285",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "boshlash",
+    "capability": null,
+    "difficulty": "beginner",
+    "duration_sec": 172,
+    "tags": [],
+    "steps": [
+      "Ro'yxatdan o'ting",
+      "Raqamni Telegram orqali tasdiqlang",
+      "Faoliyat turini tanlang",
+      "Dollar kursini sozlang",
+      "Joylarni qo'shing: do'kon, ombor, uy"
+    ],
+    "transcript": "",
+    "sort_order": 110,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:16Z",
+    "updated_at": "2026-12-14T18:02:16Z"
+  },
+  {
+    "id": "679e464d-28e9-4dfc-a3f9-b41074d984c1",
+    "slug": "avto-02-asosiy-oyna",
+    "title": "2-dars. Asosiy oyna: bo'limlar bilan tanishuv",
+    "description": "Tizimchi'ning asosiy oynasi bilan tanishamiz: qaysi bo'lim qayerda va har kuni nimaga qaraysiz.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-02-asosiy-oyna.mp4?v=14982eb4b7",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-02-asosiy-oyna.jpg?v=2360925745",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-02-asosiy-oyna.vtt?v=48a97de5dc",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "boshlash",
+    "capability": null,
+    "difficulty": "beginner",
+    "duration_sec": 94,
+    "tags": [],
+    "steps": [
+      "Asosiy oyna",
+      "Bo'limlar bo'ylab qisqa sayohat"
+    ],
+    "transcript": "",
+    "sort_order": 120,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:16Z",
+    "updated_at": "2026-12-14T18:02:16Z"
+  },
+  {
+    "id": "3035d962-99d7-4e6b-bbdf-158549a048ed",
+    "slug": "avto-03-tovar-qoshish",
+    "title": "3-dars. Tovar qo'shish: katalog raqami, mashinalar, polka",
+    "description": "Omborga yangi detal qo'shamiz: katalog raqami, mos mashinalar, narx va polkasi bilan.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-03-tovar-qoshish.mp4?v=645225e7cc",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-03-tovar-qoshish.jpg?v=323f2ea3d6",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-03-tovar-qoshish.vtt?v=e4986127d2",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "ombor",
+    "capability": null,
+    "difficulty": "beginner",
+    "duration_sec": 132,
+    "tags": [],
+    "steps": [
+      "«Ombor» → «+ Tovar»",
+      "Detal ma'lumotlarini yozing",
+      "Polka, joylar va narx tarixi"
+    ],
+    "transcript": "",
+    "sort_order": 130,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:17Z",
+    "updated_at": "2026-12-14T18:02:17Z"
+  },
+  {
+    "id": "a41638a5-2f84-4104-addb-9500734e1e78",
+    "slug": "avto-04-kirim",
+    "title": "4-dars. Kirim: Excel, AI va ta'minotchilar",
+    "description": "Optovikdan kelgan tovarni bir yo'la kiritamiz — Excel nakladnoydan, kirim hujjati orqali. So'ng ta'minotchilar va ularning narxlarini ko'ramiz.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-04-kirim.mp4?v=03d9e1cdb8",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-04-kirim.jpg?v=eb6cfaaf9c",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-04-kirim.vtt?v=585ac9b57f",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "taminot",
+    "capability": "kirim-hujjati",
+    "difficulty": "intermediate",
+    "duration_sec": 208,
+    "tags": [],
+    "steps": [
+      "Kelgan tovarni kiritishning 3 yo'li",
+      "Excel ustunlarini tekshiring",
+      "Kirim hujjatini tasdiqlang",
+      "Ta'minotchilar va ularga qarz",
+      "Qaysi optovikdan arzon?"
+    ],
+    "transcript": "",
+    "sort_order": 140,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:17Z",
+    "updated_at": "2026-12-14T18:02:17Z"
+  },
+  {
+    "id": "719a8583-7aff-4261-9725-59c751351d50",
+    "slug": "avto-05-qidiruv",
+    "title": "5-dars. Qidiruv: raqam, nom va mashina bo'yicha",
+    "description": "Detalni bir zumda topamiz: katalog raqami, nomi va mashina bo'yicha.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-05-qidiruv.mp4?v=1efa26f345",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-05-qidiruv.jpg?v=b0f711697f",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-05-qidiruv.vtt?v=b12d2586be",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "savdo",
+    "capability": null,
+    "difficulty": "beginner",
+    "duration_sec": 85,
+    "tags": [],
+    "steps": [
+      "Detalni bir zumda toping",
+      "Omborni mashina bo'yicha saralang"
+    ],
+    "transcript": "",
+    "sort_order": 150,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:17Z",
+    "updated_at": "2026-12-14T18:02:17Z"
+  },
+  {
+    "id": "c4fc041d-851e-4344-9bc3-756161ed40bd",
+    "slug": "avto-06-savdo",
+    "title": "6-dars. Savdo: savat, to'lov, chek, qaytarish",
+    "description": "Savdo qilamiz: detalni savatga qo'shamiz, to'lovni tanlaymiz, chek chiqaramiz va qaytarishni ko'ramiz.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-06-savdo.mp4?v=cd8d99110c",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-06-savdo.jpg?v=da32976bc0",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-06-savdo.vtt?v=f1cc6957fc",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "savdo",
+    "capability": "kassa",
+    "difficulty": "beginner",
+    "duration_sec": 184,
+    "tags": [],
+    "steps": [
+      "Detalni savatga qo'shing",
+      "Soni, narxi va joyini tekshiring",
+      "To'lov turini tanlang va soting",
+      "Sotuvlar tarixi",
+      "Chekni chiqaring",
+      "Qaytarish (vozvrat)"
+    ],
+    "transcript": "",
+    "sort_order": 160,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:18Z",
+    "updated_at": "2026-12-14T18:02:18Z"
+  },
+  {
+    "id": "6dd46792-4379-4d25-ad93-58654c336215",
+    "slug": "avto-07-ustalar-qarzi",
+    "title": "7-dars. Ustalar qarzi: to'lov va eslatmalar",
+    "description": "Ustalar qarzini yuritamiz: to'lov qabul qilish, qarzni qo'lda yozish va avtomatik eslatmalar.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-07-ustalar-qarzi.mp4?v=83a0f08465",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-07-ustalar-qarzi.jpg?v=8525908e23",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-07-ustalar-qarzi.vtt?v=83fbe43ca5",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "mijozlar",
+    "capability": "qarzlar",
+    "difficulty": "beginner",
+    "duration_sec": 149,
+    "tags": [],
+    "steps": [
+      "Mijoz kartasi",
+      "To'lovni qabul qiling",
+      "Qarzni qo'lda yozish",
+      "Avtomatik eslatmalarni yoqing"
+    ],
+    "transcript": "",
+    "sort_order": 170,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:18Z",
+    "updated_at": "2026-12-14T18:02:18Z"
+  },
+  {
+    "id": "526a6038-b359-40cd-a9b3-7795e6c29a4e",
+    "slug": "avto-08-buyurtmalar",
+    "title": "8-dars. Buyurtmalar: olib kelish ro'yxati",
+    "description": "Mijoz buyurtmasini olamiz: omborda yo'q detalni yozib qo'yamiz va optovikka olib kelish ro'yxatini yuboramiz.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-08-buyurtmalar.mp4?v=be38fcad40",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-08-buyurtmalar.jpg?v=4b57d405e6",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-08-buyurtmalar.vtt?v=b65cbd7403",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "savdo",
+    "capability": "buyurtma",
+    "difficulty": "beginner",
+    "duration_sec": 119,
+    "tags": [],
+    "steps": [
+      "Yangi buyurtma oling",
+      "Buyurtmani kuzating",
+      "Olib kelish ro'yxati"
+    ],
+    "transcript": "",
+    "sort_order": 180,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:18Z",
+    "updated_at": "2026-12-14T18:02:18Z"
+  },
+  {
+    "id": "e8e5d571-4c4f-4d5a-8a2e-1d2366718558",
+    "slug": "avto-09-ombor",
+    "title": "9-dars. Ombor: ko'chirish, sanoq, narxlar",
+    "description": "Ombor ishlarini ko'ramiz: detal amallari, joydan joyga ko'chirish, sanoq va narxlarni bir yo'la o'zgartirish.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-09-ombor.mp4?v=6a0d3b109a",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-09-ombor.jpg?v=bfdc80ca99",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-09-ombor.vtt?v=8638c6dd4b",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "ombor",
+    "capability": null,
+    "difficulty": "intermediate",
+    "duration_sec": 159,
+    "tags": [],
+    "steps": [
+      "Detal amallari",
+      "Joydan joyga ko'chirish",
+      "Inventarizatsiya (sanoq)",
+      "Narxlarni ommaviy o'zgartirish"
+    ],
+    "transcript": "",
+    "sort_order": 190,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:19Z",
+    "updated_at": "2026-12-14T18:02:19Z"
+  },
+  {
+    "id": "14a4004f-f44e-44a3-9b4f-325cd1cfb753",
+    "slug": "avto-10-ai-yordamchi",
+    "title": "10-dars. AI yordamchi: savol bering",
+    "description": "AI yordamchidan foydalanamiz: savolni yozasiz yoki aytasiz.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-10-ai-yordamchi.mp4?v=56eae36332",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-10-ai-yordamchi.jpg?v=24cffbe90d",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-10-ai-yordamchi.vtt?v=9f316176b5",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "hisobot",
+    "capability": "ai-yordamchi",
+    "difficulty": "beginner",
+    "duration_sec": 68,
+    "tags": [],
+    "steps": [
+      "Savolingizni yozing yoki ayting"
+    ],
+    "transcript": "",
+    "sort_order": 200,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:19Z",
+    "updated_at": "2026-12-14T18:02:19Z"
+  },
+  {
+    "id": "d2bdd9da-457d-4174-93a8-c83312f45501",
+    "slug": "avto-11-hisobot",
+    "title": "11-dars. Hisobot: foyda va tovar tahlili",
+    "description": "Hisobotni ko'ramiz: tanlangan davrdagi tushum, foyda, xarajatlar va qaysi detallar yaxshi sotilayotgani.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-11-hisobot.mp4?v=34712855e2",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-11-hisobot.jpg?v=d4856f738d",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-11-hisobot.vtt?v=a1a13ba06c",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "hisobot",
+    "capability": "moliya",
+    "difficulty": "beginner",
+    "duration_sec": 84,
+    "tags": [],
+    "steps": [
+      "Davrni tanlang — raqamlar tayyor",
+      "Tovar tahlili va xarajatlar"
+    ],
+    "transcript": "",
+    "sort_order": 210,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:19Z",
+    "updated_at": "2026-12-14T18:02:19Z"
+  },
+  {
+    "id": "7c971580-9e06-4d98-9716-d3ed28a083d1",
+    "slug": "avto-12-xodimlar",
+    "title": "12-dars. Xodimlar: login va ruxsatlar",
+    "description": "Xodim qo'shamiz: unga login beramiz, lavozim tanlaymiz va nimani ko'rishini sozlaymiz.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-12-xodimlar.mp4?v=a7abb1d5bf",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-12-xodimlar.jpg?v=7a3710ec30",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-12-xodimlar.vtt?v=f79970a148",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "xodimlar",
+    "capability": "ruxsatlar",
+    "difficulty": "intermediate",
+    "duration_sec": 104,
+    "tags": [],
+    "steps": [
+      "Xodim qo'shish",
+      "Ism, login va lavozim",
+      "Ruxsatlarni sozlang"
+    ],
+    "transcript": "",
+    "sort_order": 220,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:20Z",
+    "updated_at": "2026-12-14T18:02:20Z"
+  },
+  {
+    "id": "3400ec79-f9e3-4e62-8f9b-107fdb73e2d1",
+    "slug": "avto-13-sozlamalar",
+    "title": "13-dars. Sozlamalar: chek va Telegram",
+    "description": "Chek va printerni hamda Telegram'dagi kunlik hisobotni sozlaymiz.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-13-sozlamalar.mp4?v=37e8545eb5",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-13-sozlamalar.jpg?v=0abfbee7fc",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-13-sozlamalar.vtt?v=2fbd7726b9",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "platforma",
+    "capability": null,
+    "difficulty": "beginner",
+    "duration_sec": 77,
+    "tags": [],
+    "steps": [
+      "Chek va printer",
+      "Telegram'da kunlik hisobot"
+    ],
+    "transcript": "",
+    "sort_order": 230,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:20Z",
+    "updated_at": "2026-12-14T18:02:20Z"
+  },
+  {
+    "id": "55afe414-0009-4bac-9906-140166413199",
+    "slug": "avto-14-telefonda",
+    "title": "14-dars. Telefonda: ilovani o'rnatish",
+    "description": "Tizimchi'ni kompyuter va telefonga o'rnatamiz. Hamma joyda bir xil login — ma'lumotlar ham bir xil.",
+    "video_url": "https://tizimchi.com/media/qollanmalar/avto-14-telefonda.mp4?v=2cfad4829f",
+    "thumbnail_url": "https://tizimchi.com/media/qollanmalar/avto-14-telefonda.jpg?v=cb6e6ccf93",
+    "captions_url": "https://tizimchi.com/media/qollanmalar/avto-14-telefonda.vtt?v=0cd91e958f",
+    "industries": [
+      "avto-ehtiyot-qismlar"
+    ],
+    "product_section": "platforma",
+    "capability": "qurilmalar",
+    "difficulty": "beginner",
+    "duration_sec": 120,
+    "tags": [],
+    "steps": [
+      "Yuklab olish sahifasi",
+      "Kompyuterga o'rnatish (Windows)",
+      "Android telefonga o'rnatish",
+      "iPhone'ga qo'shish",
+      "Bir login — hamma joyda bir xil ma'lumot"
+    ],
+    "transcript": "",
+    "sort_order": 240,
+    "is_featured": false,
+    "published_at": "2026-12-14T18:02:20Z",
+    "updated_at": "2026-12-14T18:02:20Z"
+  }
+]

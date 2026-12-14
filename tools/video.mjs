@@ -6,7 +6,8 @@
 //   npm run video -- add <fayl | YouTube havola> --title "Kassada sotuv" --section savdo
 //        [--capability kassa] [--industries umumiy,dorixona] [--level beginner|intermediate|advanced]
 //        [--description "..."] [--steps "1-qadam | 2-qadam | ..."] [--slug kassada-sotuv] [--featured] [--sort 10]
-//        [--poster 12]  (muqova — shu soniyadagi kadr)   [--duration 2:35]  (faqat YouTube uchun)
+//        [--poster 12]  (muqova — shu soniyadagi kadr)   [--cover muqova.jpg]  (tayyor muqova rasmi)
+//        [--captions subtitr.srt]  (.srt yoki .vtt — pleyerda o'zbekcha subtitr)   [--duration 2:35]  (faqat YouTube uchun)
 //   npm run video -- list
 //   npm run video -- remove <manzil>
 //
@@ -119,19 +120,37 @@ function add() {
     fs.renameSync(tmp, mp4);
     const dur = Number(JSON.parse(run(FFPROBE, ["-v", "error", "-show_entries", "format=duration", "-of", "json", mp4])).format.duration);
     duration_sec = Math.round(dur);
-    const at = opt.poster != null && opt.poster !== true ? Number(opt.poster) : Math.min(dur * 0.15, 20);
-    if (!(at >= 0 && at < dur)) die(`--poster: 0 … ${Math.floor(dur)} soniya`);
-    run(FFMPEG, ["-y", "-loglevel", "error", "-ss", at.toFixed(2), "-i", mp4, "-frames:v", "1", "-vf", "scale='min(1280,iw)':-2", "-q:v", "3", jpg]);
+    if (typeof opt.cover === "string") {
+      if (!fs.existsSync(opt.cover)) die(`--cover: fayl topilmadi: ${opt.cover}`);
+      run(FFMPEG, ["-y", "-loglevel", "error", "-i", opt.cover, "-frames:v", "1", "-vf", "scale='min(1280,iw)':-2", "-q:v", "3", jpg]);
+    } else {
+      const at = opt.poster != null && opt.poster !== true ? Number(opt.poster) : Math.min(dur * 0.15, 20);
+      if (!(at >= 0 && at < dur)) die(`--poster: 0 … ${Math.floor(dur)} soniya`);
+      run(FFMPEG, ["-y", "-loglevel", "error", "-ss", at.toFixed(2), "-i", mp4, "-frames:v", "1", "-vf", "scale='min(1280,iw)':-2", "-q:v", "3", jpg]);
+    }
     video_url = `${MEDIA_URL}/${slug}.mp4?v=${hash(mp4)}`;
     thumbnail_url = `${MEDIA_URL}/${slug}.jpg?v=${hash(jpg)}`;
     console.log(`  ${path.relative(ROOT, mp4)} — ${(fs.statSync(mp4).size / 1048576).toFixed(1)} MB, ${fmt(duration_sec)}`);
+  }
+
+  // Subtitr: .srt → WebVTT (brauzer <track> faqat VTT o'qiydi); berilmasa — avvalgisi qoladi
+  let captions_url = old?.captions_url || null;
+  if (typeof opt.captions === "string") {
+    if (!fs.existsSync(opt.captions)) die(`--captions: fayl topilmadi: ${opt.captions}`);
+    let txt = fs.readFileSync(opt.captions, "utf8").replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+    if (!/^WEBVTT/.test(txt)) txt = "WEBVTT\n\n" + txt.replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, "$1.$2");
+    if (!/-->/.test(txt)) die("--captions: subtitr vaqtlari topilmadi (.srt yoki .vtt kerak)");
+    fs.mkdirSync(OUT, { recursive: true });
+    const vtt = path.join(OUT, `${slug}.vtt`);
+    fs.writeFileSync(vtt, txt.trimEnd() + "\n");
+    captions_url = `${MEDIA_URL}/${slug}.vtt?v=${hash(vtt)}`;
   }
 
   const now = new Date().toISOString().replace(/\.\d+Z$/, "Z");
   const row = {
     id: old?.id || crypto.randomUUID(), slug, title,
     description: typeof opt.description === "string" ? opt.description.trim() : old?.description || "",
-    video_url, thumbnail_url, captions_url: null, industries, product_section: opt.section, capability, difficulty: level,
+    video_url, thumbnail_url, captions_url, industries, product_section: opt.section, capability, difficulty: level,
     duration_sec, tags: old?.tags || [], steps: steps.length ? steps : old?.steps || [], transcript: old?.transcript || "",
     sort_order: opt.sort != null && opt.sort !== true ? Number(opt.sort) : old?.sort_order ?? (Math.max(0, ...rows.map((r) => r.sort_order || 0)) + 10),
     is_featured: opt.featured === true || (opt.featured == null && old?.is_featured === true),
@@ -157,7 +176,7 @@ function remove() {
   const rows = readList();
   if (!rows.some((r) => r.slug === slug)) die(`«${slug}» yo'q — ro'yxat: npm run video -- list`);
   writeList(rows.filter((r) => r.slug !== slug));
-  for (const ext of ["mp4", "jpg"]) fs.rmSync(path.join(OUT, `${slug}.${ext}`), { force: true });
+  for (const ext of ["mp4", "jpg", "vtt"]) fs.rmSync(path.join(OUT, `${slug}.${ext}`), { force: true });
   console.log(`✓ o'chirildi: ${slug} (serverdan keyingi deploy'da o'chadi)`);
 }
 

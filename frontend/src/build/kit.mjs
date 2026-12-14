@@ -144,7 +144,7 @@ export async function tutorialsSlot(c, o) {
   const empty = { title: o.emptyTitle || T.EMPTY_SECTION.title, text: o.emptyText || T.EMPTY_SECTION.text };
   return `<div class="tslot${o.cls ? " " + o.cls : ""}" data-tutorials="${esc(o.filter)}" data-limit="${o.limit || 3}"
       data-empty-title="${at(empty.title)}" data-empty-text="${at(empty.text)}" aria-live="polite">
-    ${list.length ? `<div class="tgrid">${list.map((t) => T.cardHTML(t, c.tctx)).join("")}</div>`
+    ${list.length ? T.slotHTML(list, c.tctx)
       : T.emptyHTML({ ...empty, actions: o.emptyActions || "" }, c.tctx)}
     ${o.emptyActions ? `<template data-empty-actions>${o.emptyActions}</template>` : ""}
   </div>`;

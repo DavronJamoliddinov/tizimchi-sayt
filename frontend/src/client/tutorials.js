@@ -143,7 +143,7 @@ function cover(/** @type {Tutorial} */ t, /** @type {Ctx} */ c, eager = false) {
 export function cardHTML(/** @type {Tutorial} */ t, /** @type {Ctx} */ c) {
   const dur = fmtDuration(t.duration);
   return `<article class="tcard">
-    <div class="tcard-media">${cover(t, c)}<span class="tcard-play" aria-hidden="true">${c.icon("play")}</span>${dur ? `<span class="tcard-dur">${esc(dur)}</span>` : ""}</div>
+    <div class="tcard-media">${cover(t, c)}<span class="tcard-play" aria-hidden="true">${c.icon("play")}</span><span class="tcard-dur">${c.icon("play")}${esc(dur)}</span></div>
     <div class="tcard-body">
       <div class="chips">${t.section ? `<span class="chip">${tx(c.label.section(t.section))}</span>` : ""}<span class="chip chip-soft">${tx(c.label.level(t.level))}</span></div>
       <h3 class="tcard-title"><a class="stretch" href="${esc(c.href(t))}" data-track="tutorial_opened" data-slug="${esc(t.slug)}">${tx(t.title)}</a></h3>
@@ -209,6 +209,21 @@ export const EMPTY_SECTION = { title: "Video qo'llanma tez orada", text: "Bu bo'
 export const EMPTY_LIBRARY = { title: "Video qo'llanmalar tayyorlanmoqda", text: "Birinchi videolar tez orada qo'shiladi. Hozircha jonli demoda tizimni xavfsiz sinab ko'rishingiz mumkin." };
 
 const grid = (/** @type {Tutorial[]} */ l, /** @type {Ctx} */ c) => `<div class="tgrid">${l.map((t) => cardHTML(t, c)).join("")}</div>`;
+
+/** Kurs ro'yxati: muqova, sarlavha, bo'lim va daraja — 4+ video kartochkalardan ko'ra tez ko'zdan kechiriladi */
+export function listHTML(/** @type {Tutorial[]} */ l, /** @type {Ctx} */ c) {
+  const min = Math.round(l.reduce((s, t) => s + (t.duration || 0), 0) / 60);
+  return `<p class="tlist-sum">${c.icon("circle-play")}<span>${l.length} ta video${min ? ` · jami ${min} daqiqa` : ""}</span></p>
+  <ol class="tlist">${l.map((t) => `<li class="trow">
+    <span class="trow-thumb">${cover(t, c)}${t.duration ? `<span class="tcard-dur">${esc(fmtDuration(t.duration))}</span>` : ""}</span>
+    <span class="trow-body"><a class="stretch trow-title" href="${esc(c.href(t))}" data-track="tutorial_opened" data-slug="${esc(t.slug)}">${tx(t.title)}</a>
+      <span class="trow-meta">${t.section ? `${tx(c.label.section(t.section))} · ` : ""}${tx(c.label.level(t.level))}</span></span>
+    ${c.icon("chevron-right")}
+  </li>`).join("")}</ol>`;
+}
+
+/** Joy (slot) ichidagi ro'yxat: 3 tagacha — kartochkalar, ko'p bo'lsa — kurs ro'yxati */
+export const slotHTML = (/** @type {Tutorial[]} */ l, /** @type {Ctx} */ c) => (l.length > 3 ? listHTML(l, c) : grid(l, c));
 
 /** Kutubxona (filtrsiz): tanlanganlar, yangi qo'shilganlar, barchasi — yoki bo'sh holat */
 export function libraryHTML(/** @type {Tutorial[]} */ all, /** @type {Ctx} */ c, emptyActions = "") {

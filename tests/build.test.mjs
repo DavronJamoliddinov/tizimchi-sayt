@@ -238,8 +238,9 @@ await test("o'z video qo'llanmalaringiz (frontend/content/tutorials.json): har q
       assert.match(r.thumbnail_url, media("jpg"), r.slug);
     }
     const group = CAPABILITY_GROUPS.find((g) => g.id === t.section);
-    assert.ok(group, `bo'lim: ${t.section}`);
-    if (t.capability) assert.ok(group.items.some((x) => x.id === t.capability), `imkoniyat: ${t.section}:${t.capability}`);
+    // «boshlash» — imkoniyatlar sahifasida guruhi yo'q bo'lim (havolasi bosh sahifadagi «Qanday boshlash»ga), imkoniyati bo'lmaydi
+    assert.ok(group || t.section === "boshlash", `bo'lim: ${t.section}`);
+    if (t.capability) assert.ok(group?.items.some((x) => x.id === t.capability), `imkoniyat: ${t.section}:${t.capability}`);
   }
 });
 await test("npm run video: YouTube havola qo'shiladi → backend'siz build sahifasini yaratadi; noto'g'ri bo'lim va havola rad etiladi; o'chiriladi", () => {

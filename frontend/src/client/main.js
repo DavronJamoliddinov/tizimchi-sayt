@@ -218,7 +218,7 @@ function renderSlots(/** @type {import("./tutorials.js").Tutorial[]} */ list) {
     if (k === "featured") l = [...l.filter((t) => t.featured), ...l.filter((t) => !t.featured)];
     l = l.slice(0, Number(el.dataset.limit) || 3);
     const tpl = /** @type {HTMLTemplateElement | null} */ (el.querySelector("template[data-empty-actions]"));
-    el.innerHTML = l.length ? `<div class="tgrid">${l.map((t) => T.cardHTML(t, tctx)).join("")}</div>`
+    el.innerHTML = l.length ? T.slotHTML(l, tctx)
       : T.emptyHTML({ title: el.dataset.emptyTitle || T.EMPTY_SECTION.title, text: el.dataset.emptyText || T.EMPTY_SECTION.text, actions: tpl ? tpl.innerHTML : "" }, tctx);
     if (tpl) el.appendChild(tpl);
   }

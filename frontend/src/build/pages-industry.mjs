@@ -108,7 +108,7 @@ export async function industryPage(c, ind) {
       ${sectionHead({ eyebrow: "Video qo'llanmalar", title: `${ind.name}: video qo'llanmalar`, id: "ivid-title" })}
       ${btn(c, "Barcha videolar", `/video-qollanmalar/?biznes=${ind.slug}`, { kind: "secondary", iconEnd: "arrow-right" })}
     </div>
-    ${await tutorialsSlot(c, { filter: `industry:${ind.slug}`, limit: 3,
+    ${await tutorialsSlot(c, { filter: `industry:${ind.slug}`, limit: 24,
       emptyActions: btn(c, ind.demo.label, demoHref, { kind: "secondary", external: true, iconEnd: "arrow-up-right" }) })}
   </div>
 </section>
