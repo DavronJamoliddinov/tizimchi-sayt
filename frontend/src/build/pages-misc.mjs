@@ -198,8 +198,9 @@ export function downloadPage(c) {
   const fileHref = (/** @type {import("./kit.mjs").DownloadFile} */ d) => `/yuklab/${d.file}`;
   const meta = (/** @type {import("./kit.mjs").DownloadFile} */ d, /** @type {string} */ req) =>
     `<p class="dl-meta">${c.icon("package")}<span>${tx(`Versiya ${d.version} · ${mb(d.bytes)} · ${req}`)}</span></p>`;
-  const getBtn = (/** @type {string} */ label, /** @type {import("./kit.mjs").DownloadFile} */ d) =>
-    btn(c, label, fileHref(d), { icon: "download", attrs: " download" });
+  // Tugma ilova serveri orqali o'tadi: yuklab olishlar sanaladi (admin panel), so'ng tizimchi.com/yuklab/<platforma> → eng yangi fayl
+  const getBtn = (/** @type {string} */ label, /** @type {"windows" | "android"} */ plat) =>
+    btn(c, label, `https://api.tizimchi.com/functions/v1/dl/${plat}`, { icon: "download", attrs: " download" });
   const open = (/** @type {string} */ label, kind = "secondary") => btn(c, label, c.appUrl(), { kind, external: true });
   /** @type {{ id: string, icon: string, title: string, sub: string, meta: string, steps: string[], note: string, actions: string[] }[]} */
   const plats = [];
@@ -210,7 +211,7 @@ export function downloadPage(c) {
         ...(win.signed ? [] : ["«Windows kompyuteringizni himoya qildi» oynasi chiqsa: «Batafsil» → «Baribir ishga tushirish» (sababi — pastda)."]),
         "O'rnatish tugagach, ish stolidagi Tizimchi belgisidan oching va login bilan kiring."],
       note: "Chekni printer oynasisiz chop etadi (58/80 mm termoprinter yoki A4), internetsiz ishlaydi, yangilanishlar o'zi keladi.",
-      actions: [getBtn("Windows uchun yuklab olish", win), open("Brauzerda ochish")] });
+      actions: [getBtn("Windows uchun yuklab olish", "windows"), open("Brauzerda ochish")] });
   }
   plats.push(apk
     ? { id: "android", icon: "smartphone", title: "Android", sub: "Telefon va planshet",
@@ -219,7 +220,7 @@ export function downloadPage(c) {
         "Telefon «noma'lum ilovalar»ga ruxsat so'rasa: «Sozlamalar» → «Ruxsat berish».",
         "«O'rnatish» ni bosing — bosh ekranda Tizimchi belgisi paydo bo'ladi."],
       note: "Yoki APK'siz: ilovani Chrome'da oching → ⋮ menyu → «Ilovani o'rnatish».",
-      actions: [getBtn("APK yuklab olish", apk), open("Chrome'da ochish")] }
+      actions: [getBtn("APK yuklab olish", "android"), open("Chrome'da ochish")] }
     : { id: "android", icon: "smartphone", title: "Android", sub: "Telefon va planshet — Chrome orqali", meta: "",
       steps: ["«Chrome'da ochish» ni bosing — ilova Chrome brauzerida ochiladi.",
         "⋮ menyu → «Ilovani o'rnatish» (yoki «Bosh ekranga qo'shish»).",

@@ -111,8 +111,9 @@ await test("yuklab olish: Windows (.exe) va Android (.apk) — tizimchi.com/yukl
   assert.match(html, /data-platforms/);
   for (const p of ["windows", "android", "ios", "desktop"]) assert.match(html, new RegExp(`data-platform="${p}"`));
   assert.equal((html.match(/<ol class="dl-steps">/g) || []).length, 4, "to'rtala qurilmaga qadamlar");
-  assert.match(html, new RegExp(`href="/yuklab/${dl.windows.file.replace(/\./g, "\\.")}" download`), "Windows dasturi o'z serverdan");
-  assert.match(html, new RegExp(`href="/yuklab/${dl.android.file.replace(/\./g, "\\.")}" download`), "Android ilovasi o'z serverdan");
+  // tugma yuklashni sanaydigan funksiya orqali (dokon_app supabase/functions/dl) → tizimchi.com/yuklab/<platforma>
+  assert.match(html, /href="https:\/\/api\.tizimchi\.com\/functions\/v1\/dl\/windows" download/, "Windows dasturi o'z serverdan");
+  assert.match(html, /href="https:\/\/api\.tizimchi\.com\/functions\/v1\/dl\/android" download/, "Android ilovasi o'z serverdan");
   assert.doesNotMatch(html, /\/download\/dukon\.apk|t\.me\/[^"]*"[^>]*>[^<]*Windows dasturini so/, "eski havolalar qolmasin");
   assert.match(html, /Versiya 9\.8\.7 · 107 MB · Windows 10 va 11/);
   assert.match(html, /Versiya 9\.8\.7 · 2,0 MB · Android 8\.0 va yangi/);
