@@ -84,7 +84,7 @@ export const LEGAL_DOCS = {
         "3.3. Hisobga ruxsatsiz kirilganiga shubha bo'lsa, Foydalanuvchi darhol parolni o'zgartirishi va Ijrochiga xabar berishi kerak.",
       ]],
       ["4. Sinov davri", [
-        "4.1. Yangi Foydalanuvchiga odatda 14 kunlik bepul sinov davri beriladi. Sinov davrida ayrim limitlar (sotuvchilar soni, AI so'rovlari) cheklangan bo'lishi mumkin.",
+        "4.1. Yangi Foydalanuvchiga odatda 30 kunlik bepul sinov davri beriladi. Sinov davrida ayrim limitlar (sotuvchilar soni, AI so'rovlari) cheklangan bo'lishi mumkin.",
         "4.2. Sinov davri tugagach, obuna to'lanmaguncha platformadan foydalanish cheklanadi. Kiritilgan ma'lumotlar saqlanib qoladi.",
       ]],
       ["5. Tariflar va to'lov", [

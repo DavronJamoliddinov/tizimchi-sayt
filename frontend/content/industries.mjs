@@ -805,7 +805,7 @@ export const INDUSTRY_PAGES = [
         { text: "Umumiy savdo, ombor va qarzlar hisobi" },
         { text: "Do'kon turi tanlanganda kerakli funksiyalar yoqiladi" },
         { text: "Funksiyalarni alohida yoqish va o'chirish" },
-        { text: "14 kun bepul sinab ko'rish" },
+        { text: "30 kun bepul sinab ko'rish" },
       ],
     },
     seo: {
@@ -848,7 +848,7 @@ export const INDUSTRY_PAGES = [
       steps: [
         { title: "So'rov", text: "Biznesingiz va jarayonlaringiz haqida qisqacha yozasiz." },
         { title: "Demo", text: "Sizga mos funksiyalarni ko'rsatamiz va savollaringizga javob beramiz." },
-        { title: "Sinov", text: "14 kun bepul sinab ko'rasiz." },
+        { title: "Sinov", text: "30 kun bepul sinab ko'rasiz." },
         { title: "Ishga tushirish", text: "Tovarlarni Excel orqali yuklab, ishni boshlaysiz." },
       ],
     },

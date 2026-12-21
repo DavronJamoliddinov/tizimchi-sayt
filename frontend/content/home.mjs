@@ -8,7 +8,7 @@ export const HERO = {
   primary: { label: "Biznesim uchun ko'rish", href: "#biznes-turlari" },
   secondary: { label: "Platformani ko'rish", href: "#platforma" },
   trust: [
-    { icon: "gift", text: "14 kun bepul sinov" },
+    { icon: "gift", text: "30 kun bepul sinov" },
     { icon: "wifi-off", text: "Internetsiz ham ishlaydi" },
     { icon: "smartphone", text: "Telefon va kompyuterda" },
     { icon: "languages", text: "O'zbek va rus tillarida" },
@@ -101,5 +101,5 @@ export const STEPS = [
   { title: "Imkoniyatlar bilan tanishing", text: "Savdo, ombor, qarzlar, xodimlar va hisobotlar qanday ishlashini ko'ring yoki jonli demoni oching.", link: { label: "Imkoniyatlar", href: "/imkoniyatlar/" } },
   { title: "Video qo'llanmalarni ko'ring", text: "Har bir bo'lim qanday ishlashini qisqa videolarda ko'rasiz.", link: { label: "Video qo'llanmalar", href: "/video-qollanmalar/" } },
   { title: "Demo yoki maslahat so'rang", text: "So'rov qoldiring — siz bilan bog'lanib, biznesingizga mos imkoniyatlarni ko'rsatamiz.", link: { label: "Demo so'rash", href: "#demo" } },
-  { title: "Ishni boshlang", text: "Hisobni o'zingiz ochasiz (14 kun bepul) yoki biz ochib beramiz. Tovarlar Excel orqali yuklanadi, savollar bo'yicha telefon va Telegram orqali yordam beramiz.", link: { label: "Bepul sinab ko'rish", href: "signup" } },
+  { title: "Ishni boshlang", text: "Hisobni o'zingiz ochasiz (30 kun bepul) yoki biz ochib beramiz. Tovarlar Excel orqali yuklanadi, savollar bo'yicha telefon va Telegram orqali yordam beramiz.", link: { label: "Bepul sinab ko'rish", href: "signup" } },
 ];

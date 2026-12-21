@@ -129,7 +129,7 @@ function footer(c) {
     ${col("Biznes turlari", INDUSTRIES.map(([code, label]) => a(`/biznes-turlari/${code}/`, label)))}
     ${col("Ilova", [
       a(c.appUrl(), "Tizimga kirish"),
-      a(c.appUrl("?signup=1"), "Bepul sinab ko'rish (14 kun)"),
+      a(c.appUrl("?signup=1"), "Bepul sinab ko'rish (30 kun)"),
       a(c.appUrl("demo.html"), "Jonli demo", true),
       a("/yuklab-olish/", "Ilovani o'rnatish"),
       ...social.map(([k, v]) => a(v, k[0].toUpperCase() + k.slice(1), true)),

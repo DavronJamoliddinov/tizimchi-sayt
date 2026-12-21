@@ -18,7 +18,7 @@ export async function homePage(c) {
   return {
     path: "/", nav: "home",
     title: "Tizimchi", fullTitle: "Tizimchi — biznesingizni bir tizimda boshqaring",
-    description: "Restoran, do'kon, supermarket, dorixona va boshqa bizneslar uchun savdo, ombor, qarzlar, xodimlar va hisobotlarni bitta tizimda yuritish. Internetsiz ham ishlaydi. 14 kun bepul.",
+    description: "Restoran, do'kon, supermarket, dorixona va boshqa bizneslar uchun savdo, ombor, qarzlar, xodimlar va hisobotlarni bitta tizimda yuritish. Internetsiz ham ishlaydi. 30 kun bepul.",
     og: "og/home.jpg", body, bodyClass: "page-home",
     preload: [`<link rel="preload" as="image" href="${c.asset("shots/d-hisobot@1x.webp")}" imagesrcset="${["1", "1.5", "2"].map((d) => `${c.asset(`shots/d-hisobot@${d}x.webp`)} ${Math.round(1536 * Number(d))}w`).join(", ")}" imagesizes="(min-width: 1200px) 1040px, 92vw" fetchpriority="high">`],
     ld: [

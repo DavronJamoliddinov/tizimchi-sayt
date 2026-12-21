@@ -284,7 +284,7 @@ export function downloadPage(c) {
     { q: "Internet bo'lmasa ishlaydimi?",
       a: "Ha. O'rnatilgan ilova internetsiz ham ochiladi va sotuv, buyurtma, kirim, qarz va to'lovlarni yozib boradi. Internet qaytganda hammasi o'zi serverga yuboriladi." },
     { q: "Login va parolni qayerdan olaman?",
-      a: "Biznes egasi ilovada ro'yxatdan o'tadi — 14 kun bepul. Xodimlarga login va parolni biznes egasi ilovaning «Xodimlar» bo'limida beradi." },
+      a: "Biznes egasi ilovada ro'yxatdan o'tadi — 30 kun bepul. Xodimlarga login va parolni biznes egasi ilovaning «Xodimlar» bo'limida beradi." },
   ];
   const files = [win, apk].filter(Boolean);
   const appLd = files.length ? {
@@ -313,7 +313,7 @@ ${verify}
     ${faqList(c, faq)}
   </div>
 </section>
-${ctaBand(c, { title: "14 kun bepul sinab ko'ring", text: "Ro'yxatdan o'ting yoki demo so'rang — biznesingizga mos imkoniyatlarni ko'rsatamiz.",
+${ctaBand(c, { title: "30 kun bepul sinab ko'ring", text: "Ro'yxatdan o'ting yoki demo so'rang — biznesingizga mos imkoniyatlarni ko'rsatamiz.",
     primary: { label: "Ro'yxatdan o'tish", href: c.appUrl("?signup=1") }, secondary: { label: "Demo so'rash", href: "/aloqa/#demo" } })}`;
   return {
     path: "/yuklab-olish/", nav: "yuklab", title: "Ilovani yuklab olish va o'rnatish",

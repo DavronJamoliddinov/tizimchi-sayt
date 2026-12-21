@@ -1,5 +1,5 @@
 // @ts-check
-/* Umumiy savollar (bosh sahifa #faq va /aloqa/). Javoblar haqiqiy jarayonga mos: o'zi ro'yxatdan o'tish (14 kun),
+/* Umumiy savollar (bosh sahifa #faq va /aloqa/). Javoblar haqiqiy jarayonga mos: o'zi ro'yxatdan o'tish (30 kun),
    admin orqali hisob ochish, Excel import, telefon va Telegram orqali yordam. Aloqa — site.config.mjs → CONTACT. */
 
 /** @typedef {{ q: string, a: string, link?: { label: string, href: string } }} Faq */
@@ -25,11 +25,11 @@ export function generalFaq(c) {
     { q: "Biznesimga mos imkoniyatlarni qanday bilaman?",
       a: "«Biznes turlari» bo'limida sohangizni tanlang: har bir sahifada tayyor imkoniyatlar va mavjud bo'lmaganlari ochiq yozilgan. Aniqlik kerak bo'lsa — demo so'rang, biznesingiz jarayonini birga ko'rib chiqamiz." },
     { q: "Tizimni sozlash va joriy qilish qanday amalga oshiriladi?",
-      a: "Hisobni o'zingiz ochishingiz mumkin (telefon raqami Telegram orqali tasdiqlanadi, 14 kun bepul) yoki bizdan so'rashingiz mumkin. Faoliyat turi tanlanganda kerakli funksiyalar o'zi yoqiladi. Tovarlar Excel orqali yoki nakladnoy rasmidan AI yordamida yuklanadi; xodimlar, printer va boshqa sozlamalar ilovaning o'zida." },
+      a: "Hisobni o'zingiz ochishingiz mumkin (telefon raqami Telegram orqali tasdiqlanadi, 30 kun bepul) yoki bizdan so'rashingiz mumkin. Faoliyat turi tanlanganda kerakli funksiyalar o'zi yoqiladi. Tovarlar Excel orqali yoki nakladnoy rasmidan AI yordamida yuklanadi; xodimlar, printer va boshqa sozlamalar ilovaning o'zida." },
     { q: "Texnik yordamni qanday olaman?",
       a: `Telefon: ${c.phone}. Telegram: @${c.telegram}. Yordam xizmati kontaktlari ilovaning o'zida ham ko'rsatilgan.` },
     { q: "Narxi qancha?",
-      a: "Obuna tarif asosida: oylik yoki bir martalik to'liq dastur. Amaldagi narxlar ilovaning «Obuna va to'lov» bo'limida ko'rsatiladi, biznesingizga mos tarifni demo vaqtida tavsiya qilamiz. Yangi hisobga 14 kunlik bepul sinov beriladi." },
+      a: "Obuna tarif asosida: oylik yoki bir martalik to'liq dastur. Amaldagi narxlar ilovaning «Obuna va to'lov» bo'limida ko'rsatiladi, biznesingizga mos tarifni demo vaqtida tavsiya qilamiz. Yangi hisobga 30 kunlik bepul sinov beriladi." },
     { q: "Ma'lumotlarim xavfsizmi?",
       a: "Har bir biznes ma'lumoti ma'lumotlar bazasi darajasida boshqalardan ajratilgan. Ulanishlar shifrlangan, ikki bosqichli himoya (2FA) bor, zaxira nusxalar shifrlangan holda saqlanadi. Ma'lumotlaringizni istalgan vaqtda Excel'ga yuklab olishingiz mumkin." },
   ];
