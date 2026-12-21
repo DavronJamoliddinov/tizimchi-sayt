@@ -20,7 +20,7 @@ export default {
   SUPABASE_ANON_KEY: "",
 
   /** Aloqa: sarlavha, footer, aloqa sahifasi va forma xatolarida ko'rsatiladi */
-  CONTACT: { PHONE: "+998 90 598 28 29", TELEGRAM: "tizimchi_admin" },
+  CONTACT: { PHONE: "+998 90 598 28 29", TELEGRAM: "tizimchi_1" },
 
   /** Maxfiylik siyosati va ofertadagi Ijrochi rekvizitlari (bo'sh maydon sahifada ko'rsatilmaydi).
       UPDATED — hujjat matni oxirgi o'zgargan sana (content/legal.mjs). */
