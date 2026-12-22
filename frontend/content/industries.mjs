@@ -544,17 +544,17 @@ export const INDUSTRY_PAGES = [
     slug: "ombor", name: "Ombor va ulgurji savdo", icon: "warehouse", tone: "slate", fit: "general",
     demo: { query: "", label: "Demo do'konni ochish" },
     card: {
-      text: "Bir nechta joy, ko'chirishlar, ta'minotchilar va ulgurji narxlar.",
+      text: "Bir nechta joy, ko'chirish hujjatlari, ta'minotchiga buyurtma, qarz limiti va ulgurji narxlar.",
       points: [
-        { text: "20 tagacha joy: do'kon, ombor va boshqalar" },
-        { text: "Joydan joyga ko'chirish jurnali" },
-        { text: "Ulgurji va miqdorga qarab narx" },
-        { text: "Katta buyurtmani to'xtamasdan yozish" },
+        { text: "20 tagacha joy, ko'chirish hujjati va yuk xati" },
+        { text: "Ulgurji, miqdorga qarab narx va mijozga shaxsiy chegirma" },
+        { text: "Qarz limiti va tannarxdan past sotmaslik" },
+        { text: "Ta'minotchiga buyurtma va prays-list" },
       ],
     },
     seo: {
       title: "Ombor va ulgurji savdo uchun hisob tizimi",
-      description: "Bir nechta ombor va joy, ko'chirishlar, ta'minotchilar, ulgurji va miqdorga qarab narx, buyurtmalar va inventarizatsiya — ombor va ulgurji savdo uchun Tizimchi.",
+      description: "Bir nechta ombor va joy, ko'chirish hujjati, ta'minotchiga buyurtma, qarz limiti, ulgurji narx va shaxsiy chegirma, prays-list — ombor va ulgurji savdo uchun Tizimchi.",
     },
     hero: {
       title: "Ombor qoldig'i va ulgurji savdoni bitta tizimda boshqaring.",
@@ -569,10 +569,13 @@ export const INDUSTRY_PAGES = [
     ],
     solutions: [
       { icon: "map-pin", title: "Joylar va polkalar", text: "Do'kon, ombor, uy va boshqa joylar — 20 tagacha. Sotuv asosiy joydan olinadi, yetmasa boshqa joylardan; sotuvchi joyni o'zi ham tanlay oladi." },
-      { icon: "arrow-right-left", title: "Ko'chirish jurnali", text: "Joydan joyga ko'chirish va har bir tuzatish jurnalga yoziladi." },
+      { icon: "arrow-right-left", title: "Ko'chirish hujjati", text: "Bir nechta tovar bitta hujjat bilan joydan joyga ko'chadi, A4 yuk xati chiqadi. Har bir ko'chirish jurnalga yoziladi, eski yuk xati jurnaldan qayta chop etiladi." },
       { icon: "list-ordered", title: "Tezkor buyurtma", text: "Qidirish → Enter → soni → Enter → keyingisi. Omborda yo'q tovar ham yoziladi, oldindan to'lov qabul qilinadi. Holatlar: Yangi → Tayyor → Berildi." },
-      { icon: "badge-percent", title: "Ulgurji va pog'onali narx", text: "Ulgurji narx ulgurji mijoz tanlanganda o'zi qo'llanadi. Miqdorga qarab 3 tagacha narx pog'onasi." },
+      { icon: "badge-percent", title: "Ulgurji narx va shaxsiy chegirma", text: "Ulgurji narx ulgurji mijoz tanlanganda o'zi qo'llanadi. Miqdorga qarab 3 tagacha narx pog'onasi. Doimiy mijozga o'z chegirma foizi — kassada chekka o'zi qo'llanadi." },
+      { icon: "shield-check", title: "Qarz limiti va zarar nazorati", text: "Har bir mijozga yoki butun do'konga qarz limiti: xodim limitdan oshirib qarzga sota olmaydi. «Tannarxdan past sotmaslik» yoqilsa, xodim tovarni kelish narxidan arzon bera olmaydi." },
+      { icon: "clipboard-list", title: "Ta'minotchiga buyurtma", text: "Kam qolgan tovarlar bir bosishda buyurtma ro'yxatiga tushadi: chop etish, Excel yoki Telegramda yuborish. Tovar kelganda buyurtma bir bosishda kirimga aylanadi." },
       { icon: "handshake", title: "Ta'minotchilar", text: "Kirim hujjati, ta'minotchi oldidagi qarz va muddatlar, tovar qaytarish va hisob-kitob varag'ini Telegramga yuborish." },
+      { icon: "printer", title: "Prays-list", text: "Narxlar ro'yxati A4 yoki Excel ko'rinishida: chakana, ulgurji yoki ikkalasi — mijozga berish uchun." },
       { icon: "chart-pie", title: "Tovar tahlili", text: "Sotilmayotgan tovarlar va muzlagan pul, 2 hafta ichida tugaydiganlar va qancha buyurtma qilish kerakligi, ABC tahlil." },
     ],
     features: [
@@ -587,7 +590,7 @@ export const INDUSTRY_PAGES = [
         "Bir nechta qurilmada real vaqtda ishlash",
       ] },
     ],
-    notes: ["Ulgurji narx va miqdorga qarab narx Sozlamalar → «Do'kon turi va funksiyalar» bo'limida yoqiladi."],
+    notes: ["Har bir funksiya — ulgurji narx, qarz limiti, shaxsiy chegirma, ta'minotchiga buyurtma va boshqalar — Sozlamalar → «Do'kon turi va funksiyalar» bo'limida alohida yoqiladi yoki o'chiriladi."],
     limits: ["Yirik logistika omborlari uchun yacheykali manzilli saqlash, terish (picking) va transport logistikasi kabi WMS funksiyalari"],
     flow: {
       title: "Ulgurji buyurtma",
@@ -600,7 +603,8 @@ export const INDUSTRY_PAGES = [
     },
     faq: [
       { q: "Bir nechta ombor bo'lsa, qoldiq qanday hisoblanadi?", a: "Har bir tovarning har bir joydagi soni alohida hisoblanadi; umumiy qoldiq — ularning yig'indisi." },
-      { q: "Ulgurji mijozlarga alohida narx bera olamanmi?", a: "Ha. Tovarga ulgurji narx yoziladi va ulgurji mijoz tanlanganda kassada o'zi qo'llanadi." },
+      { q: "Ulgurji mijozlarga alohida narx bera olamanmi?", a: "Ha. Tovarga ulgurji narx yoziladi va ulgurji mijoz tanlanganda kassada o'zi qo'llanadi. Doimiy mijozga shaxsiy chegirma foizini ham belgilash mumkin." },
+      { q: "Xodim mijozga haddan ortiq qarz berib yubormaydimi?", a: "Qarz limitini yoqsangiz — yo'q. Limit har bir mijozga alohida yoki butun do'konga bitta qo'yiladi; limitdan oshadigan qarzga sotuvni tizim o'tkazmaydi. Limitni faqat do'kon egasi o'zgartiradi." },
     ],
     sections: ["ombor", "taminot", "savdo", "hisobot"],
   },
