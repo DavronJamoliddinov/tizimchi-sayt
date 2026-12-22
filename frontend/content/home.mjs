@@ -77,8 +77,8 @@ export const TOUR = [
     id: "avto", label: "Avto ehtiyot qismlar", icon: "car", demo: "",
     views: [
       { id: "qidiruv", label: "Qidiruv", shot: "d-savdo-qidiruv", title: "Katalog raqami va mashina bo'yicha qidiruv",
-        text: "«Moy» yozasiz — tovar katalog raqami, mos mashinalar va qoldig'i bilan chiqadi. Mijoz mashinasi bo'yicha ham topiladi.",
-        points: ["Katalog raqami, nomi va mashina markasi bo'yicha", "Analog va almashtiriladigan qismlar", "Lotin va kirill yozuvida bir xil"] },
+        text: "«Moy» yozasiz — tovar katalog raqami va qoldig'i bilan chiqadi. «Nexia 3 kolodka» kabi so'rov ham ishlaydi.",
+        points: ["Katalog raqami, nomi va mashina markasi bo'yicha", "Omborda «Mashina» filtri", "Lotin va kirill yozuvida bir xil"] },
       { id: "savdo", label: "Kassa", shot: "d-savdo", title: "Usta va mijozga tez sotuv",
         text: "Naqd, karta, o'tkazma yoki qarzga. Ustalar qarzi alohida yuritiladi, eslatma Telegram orqali boradi.",
         points: ["Qarzga sotish va to'lov muddati", "Omborda qoldiq o'zi kamayadi", "Foyda har sotuvda hisoblanadi"] },
