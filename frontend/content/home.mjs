@@ -73,6 +73,49 @@ export const TOUR = [
         points: ["Muddati yaqinlashgan dorilar ro'yxati", "Seriya bo'yicha qidiruv", "Blister bilan sotish"] },
     ],
   },
+  {
+    id: "avto", label: "Avto ehtiyot qismlar", icon: "car", demo: "",
+    views: [
+      { id: "qidiruv", label: "Qidiruv", shot: "d-savdo-qidiruv", title: "Katalog raqami va mashina bo'yicha qidiruv",
+        text: "«Moy» yozasiz — tovar katalog raqami, mos mashinalar va qoldig'i bilan chiqadi. Mijoz mashinasi bo'yicha ham topiladi.",
+        points: ["Katalog raqami, nomi va mashina markasi bo'yicha", "Analog va almashtiriladigan qismlar", "Lotin va kirill yozuvida bir xil"] },
+      { id: "savdo", label: "Kassa", shot: "d-savdo", title: "Usta va mijozga tez sotuv",
+        text: "Naqd, karta, o'tkazma yoki qarzga. Ustalar qarzi alohida yuritiladi, eslatma Telegram orqali boradi.",
+        points: ["Qarzga sotish va to'lov muddati", "Omborda qoldiq o'zi kamayadi", "Foyda har sotuvda hisoblanadi"] },
+    ],
+  },
+  {
+    id: "qurilish", label: "Qurilish mollari", icon: "brick-wall", demo: "",
+    views: [
+      { id: "ombor", label: "Ombor", shot: "d-qurilish-ombor", title: "Har xil o'lchov birligi",
+        text: "Kafel m² va qutida, armatura tonna va donada. Miqdorga qarab narx pog'onalari va ulgurji narx.",
+        points: ["m², quti, tonna, dona — bitta tovarda", "Miqdorga qarab narx pog'onalari", "Material kalkulyatori kassada"] },
+    ],
+  },
+  {
+    id: "xojalik", label: "Xo'jalik mollari", icon: "spray-can", demo: "",
+    views: [
+      { id: "ombor", label: "Ombor", shot: "d-xojalik-ombor", title: "Shtrix-kodli tovarlar",
+        text: "Mayda tovarlar shtrix-kod bilan tez topiladi. Kam qolgan va tugagan tovarlar filtri doim qo'l ostida.",
+        points: ["Shtrix-kod skaneri yoki kamera", "Kam qolgan va tugagan tovarlar", "Excel'dan tez yuklash"] },
+    ],
+  },
+  {
+    id: "mehmonxona", label: "Mehmonxona", icon: "hotel", demo: "?mehmonxona=1",
+    views: [
+      { id: "jadval", label: "Xonalar jadvali", shot: "d-mehmonxona-jadval", title: "Bronlar bir jadvalda",
+        text: "Bronlar xonalar va kunlar bo'yicha bitta jadvalda. Yashayotgan mehmonlar, to'lanmagan hisob va ta'mirga yopilgan xonalar ko'rinadi.",
+        points: ["7, 14 yoki 30 kunlik ko'rinish", "Bo'sh katakni bosib bron qilish", "To'lov va qarz hisobi"] },
+    ],
+  },
+  {
+    id: "talim", label: "O'quv markazi", icon: "graduation-cap", demo: "?talim=1",
+    views: [
+      { id: "panel", label: "Panel", shot: "d-talim-panel", title: "O'quvchilar, guruhlar, davomat",
+        text: "O'quvchilar, guruhlar, davomat, muddati o'tgan qarz va kunlik tushum bitta panelda.",
+        points: ["Guruh va dars jadvali", "Davomat va to'lov nazorati", "Ota-onaga Telegram orqali xabar"] },
+    ],
+  },
 ];
 
 /** «Biznesingizni boshqarish yanada tushunarli bo'lsin» — aniq misollar, kafolatsiz */
